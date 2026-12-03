@@ -18,15 +18,8 @@
       "title": "The professionalization project of peer support workers",
       "blurb": "We examine how peer support workers have sought over the last two decades to carve out a space for their practice within the professional sector of mental health care.",
       "image": "images/Peer_support.jpg",
-      "pdf": "#",
-      "pdfLabel": "Coming soon",
-      "resources": [
-        {
-          "title": "Liminal becomings - AOM 2025 slides",
-          "pdf": "data-files/Bouchard et al. - Liminal becomings - AOM 2025.pdf",
-          "label": "AOM 2025 slides"
-        }
-      ],
+      "pdf": "data-files/Bouchard et al. - Liminal becomings - AOM 2025.pdf",
+      "pdfLabel": "AOM 2025 slides",
       "category": "health",
       "organizations": [
         "FRQSC"
@@ -36,22 +29,6 @@
         "Steve Maguire",
         "Ann Langley",
         "Luciano Barin Cruz"]
-    },
-    {
-      "title": "Bonding rituals in the workplace",
-      "blurb": "We reveal the ritualized process of creating supportive spaces that strengthen trust and foster collective learning in the workplace.",
-      "image": "images/Ritual.jpg",
-      "pdf": "https://www.workties.org/post/vulnerability-in-the-workplace",
-      "pdfLabel": "WorkTies post",
-      "category": "health",
-      "organizations": [
-        "SSHRC"
-      ],
-      "authors": [
-        "Mathieu Bouchard",
-        "Samia Chreim",
-        "Qingyi Zhu"
-      ]
     },
     {
       "title": "Prefigurative pedagogies in business schools",
@@ -87,28 +64,13 @@
       ]
     },
     {
-      "title": "Negotiating (dis)order in a center for homeschoolers",
-      "blurb": "We explore how board administrators, parents, and staff educators influence an alternative pedagogal space operating outside of the formal school system.",
-      "image": "images/Homeschooling.jpg",
-      "pdf": "#",
-      "pdfLabel": "Coming soon",
-      "category": "education",
-      "organizations": [
-        "SSHRC"
-      ],
-      "authors": [
-        "Mathieu Bouchard",
-        "Samia Chreim"
-      ],
-      "studentResearchers": [
-      ]
-    },
-    {
-      "title": "Cycling activism for sustainable cities",
+      "title": "Cycling the city: an ecosystem perspective",
       "blurb": "We investigate the formation of entrepreneurial ecosystems for social change to create urban communities where active transportation is the norm and car is the exception.",
       "image": "images/Cycling_activism.JPG",
       "pdf": "https://telfer.uottawa.ca/en/telfer-knowledge-hub/research-news/alternative-entrepreneurial-ecosystems-the-case-of-cycling-activism-in-ottawa/",
       "pdfLabel": "Project overview",
+      "pdf2": "https://ici.radio-canada.ca/ohdio/premiere/emissions/les-matins-d-ici/segments/rattrapage/2534798/pourquoi-pistes-cyclables-sont-elles-autant-un-enjeu-polarisant",
+      "pdfLabel2": "Entrevue à Radio-Canada",
       "resources": [
        {
           "title": "SDG Month 2026 Prefiguration Workshop",
@@ -130,7 +92,41 @@
         "Mathieu Bouchard"
       ],
       "studentResearchers": [
-        "Jacques Herve Nguetsop"
+        "Jacques Herve Nguetsop",
+        "Karina Viktor"
+      ]
+    },
+    {
+      "title": "Bonding rituals in the workplace",
+      "blurb": "We reveal the ritualized process of creating supportive spaces that strengthen trust and foster collective learning in the workplace.",
+      "image": "images/Ritual.jpg",
+      "pdf": "https://www.workties.org/post/vulnerability-in-the-workplace",
+      "pdfLabel": "WorkTies post",
+      "category": "health",
+      "organizations": [
+        "SSHRC"
+      ],
+      "authors": [
+        "Mathieu Bouchard",
+        "Samia Chreim",
+        "Qingyi Zhu"
+      ]
+    },
+    {
+      "title": "Negotiating (dis)order in a center for homeschoolers",
+      "blurb": "We explore how board administrators, parents, and staff educators influence an alternative pedagogal space operating outside of the formal school system.",
+      "image": "images/Homeschooling.jpg",
+      "pdf": "#",
+      "pdfLabel": "Coming soon",
+      "category": "education",
+      "organizations": [
+        "SSHRC"
+      ],
+      "authors": [
+        "Mathieu Bouchard",
+        "Samia Chreim"
+      ],
+      "studentResearchers": [
       ]
     },
     {
