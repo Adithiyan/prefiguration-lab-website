@@ -231,9 +231,17 @@ const defaultContent = {
     fr: "Série de formation en six modules sur le démarrage d'une communauté de pratique — coproduite par le Laboratoire sur la Préfiguration et l'École de management Telfer, Université d'Ottawa.",
   },
   training: {
-    brand: {
-      plab: "images/PLab logo - transparent.png",
-      telfer: "https://telfer.uottawa.ca/assets/images/brand/Tertiary_Black3.png",
+    intro: {
+      copy: {
+        en: "This training is made up of six video modules, available in English and French, that guide you through launching a community of practice, from its identity to its impact. Start by browsing the introduction document, then watch the modules at your own pace.",
+        fr: "Cette formation se compose de six modules vidéo, offerts en français et en anglais, qui accompagnent le démarrage d'une communauté de pratique, de son identité jusqu'à son impact. Parcourez d'abord le document d'introduction, puis visionnez les modules à votre rythme.",
+      },
+      pdfEn: "data-files/Prefiguration%20Lab%202026%20-%20Succeding%20with%20a%20community%20of%20practice.pdf",
+      pdfFr: "data-files/Lab%20prefiguration%202026%20-%20Reussir%20une%20communaute%20de%20pratique.pdf",
+      pdfLabel: {
+        en: "Browse the introduction document",
+        fr: "Parcourir le document d'introduction",
+      },
     },
     modules: [
       { number: 1, title: { en: "Identity", fr: "Identité" }, description: { en: "Developing a shared understanding of what your community of practice represents — its practice, members, and boundaries.", fr: "Développer une compréhension commune de ce que représente votre communauté de pratique — sa pratique, ses membres et ses frontières." }, videoEn: "", videoFr: "", pdf: "" },
@@ -616,7 +624,7 @@ function renderTeam(team = []) {
 
     const nameBlock = document.createElement("div");
     const name = document.createElement("h3");
-    name.className = "font-bold text-gray-900 text-sm leading-tight";
+    name.className = "font-bold text-gray-900 text-[0.9rem] leading-tight";
     name.textContent = member.name || "";
     const role = document.createElement("p");
     role.className = "text-[10px] text-[#90191d] font-medium mt-0.5";
@@ -630,7 +638,7 @@ function renderTeam(team = []) {
 
     if (member.bio) {
       const bio = document.createElement("p");
-      bio.className = "text-xs text-gray-600 leading-relaxed flex-1";
+      bio.className = "text-sm text-gray-600 leading-relaxed flex-1";
       bio.textContent = member.bio;
       card.appendChild(bio);
     }
@@ -689,7 +697,7 @@ function renderCollaborators(collaborators = []) {
     }
 
     const name = document.createElement("h3");
-    name.className = "font-bold text-gray-900 text-sm leading-tight";
+    name.className = "font-bold text-gray-900 text-[0.9rem] leading-tight";
     name.textContent = member.name || "";
 
     header.appendChild(photoBox);
@@ -701,7 +709,7 @@ function renderCollaborators(collaborators = []) {
       (member.role && !isPlaceholder(member.role) && member.role) || "";
     if (bioText) {
       const bio = document.createElement("p");
-      bio.className = "text-xs text-gray-600 leading-relaxed flex-1";
+      bio.className = "text-sm text-gray-600 leading-relaxed flex-1";
       bio.textContent = bioText;
       card.appendChild(bio);
     }
@@ -886,13 +894,14 @@ let trainingLang = "en";
 
 function renderTraining(training, copy) {
   const titleEl = document.getElementById("training-title");
-  const titles = { en: "Community of practice training", fr: "Formation sur les communautés de pratique" };
+  const titles = { en: "Succeeding with a community of practice", fr: "Réussir une communauté de pratique" };
 
   function applyLang(lang) {
     trainingLang = lang;
     if (titleEl) titleEl.textContent = titles[lang] || titles.en;
     const copyText = copy && copy[lang] ? copy[lang] : (typeof copy === "string" ? copy : "");
     setText("training-copy", copyText);
+    renderTrainingIntro(training && training.intro);
     renderTrainingModules(training && training.modules, true);
     document.querySelectorAll(".lang-btn").forEach((b) =>
       b.classList.toggle("lang-btn--active", b.dataset.lang === lang)
@@ -903,7 +912,7 @@ function renderTraining(training, copy) {
   if (titleEl) titleEl.textContent = titles[trainingLang];
   const initCopy = copy && copy[trainingLang] ? copy[trainingLang] : (typeof copy === "string" ? copy : "");
   setText("training-copy", initCopy);
-  renderTrainingBrand(training && training.brand);
+  renderTrainingIntro(training && training.intro);
   renderTrainingModules(training && training.modules, false);
 
   document.querySelectorAll(".lang-btn").forEach((btn) => {
@@ -911,20 +920,27 @@ function renderTraining(training, copy) {
   });
 }
 
-function renderTrainingBrand(brand) {
-  const el = document.getElementById("training-brand");
-  if (!el || !brand) return;
+function renderTrainingIntro(intro) {
+  const el = document.getElementById("training-intro");
+  if (!el) return;
   el.innerHTML = "";
-  ["plab", "telfer"].forEach((key) => {
-    if (!brand[key]) return;
-    const img = document.createElement("img");
-    img.src = brand[key];
-    img.alt = key === "plab" ? "Prefiguration Lab" : "Telfer School of Management";
-    img.className = "training-brand-logo";
-    img.loading = "lazy";
-    img.decoding = "async";
-    el.appendChild(img);
-  });
+  if (!intro) return;
+
+  // Merged into the training-copy paragraph (set just before this call)
+  const text = (intro.copy && intro.copy[trainingLang]) || "";
+  const copyEl = document.getElementById("training-copy");
+  if (text && copyEl) copyEl.textContent += (copyEl.textContent ? " " : "") + text;
+
+  const pdfUrl = trainingLang === "fr" ? intro.pdfFr : intro.pdfEn;
+  if (pdfUrl && !isPlaceholder(pdfUrl)) {
+    const link = document.createElement("a");
+    link.href = pdfUrl;
+    link.target = "_blank";
+    link.rel = "noopener noreferrer";
+    link.className = "button";
+    link.innerHTML = `${(intro.pdfLabel && intro.pdfLabel[trainingLang]) || ""} <svg class="inline-block w-3 h-3 align-middle"viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>`;
+    el.appendChild(link);
+  }
 }
 
 function renderTrainingModules(modules, alreadyVisible) {
@@ -954,7 +970,7 @@ function renderTrainingModules(modules, alreadyVisible) {
     num.textContent = mod.number || "";
 
     const title = document.createElement("h3");
-    title.className = "font-bold text-gray-900 text-sm leading-tight";
+    title.className = "font-bold text-gray-900 text-[0.9rem] leading-tight";
     title.textContent = (mod.title && mod.title[trainingLang]) || "";
 
     header.appendChild(num);
@@ -963,7 +979,7 @@ function renderTrainingModules(modules, alreadyVisible) {
 
     if (mod.description) {
       const desc = document.createElement("p");
-      desc.className = "text-xs text-gray-600 leading-relaxed flex-1";
+      desc.className = "text-sm text-gray-600 leading-relaxed flex-1";
       desc.textContent = (mod.description && mod.description[trainingLang]) || "";
       card.appendChild(desc);
     }
@@ -1048,7 +1064,7 @@ function renderResources(resources = []) {
 
     // Title
     const title = document.createElement("p");
-    title.className = "text-xs font-semibold text-gray-900 leading-snug flex-1";
+    title.className = "text-[0.9rem] font-semibold text-gray-900 leading-snug flex-1";
     title.textContent = resource.title || "";
     li.appendChild(title);
 

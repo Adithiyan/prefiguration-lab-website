@@ -139,14 +139,13 @@ h1, h2, h3, .logo-text, .logo-mark {
 .button:hover { background-color: var(--teal-light); }
 
 /* Training language toggle */
-.lang-toggle { display: inline-flex; border: 1.5px solid #d0dae8; border-radius: 999px; overflow: hidden; margin-top: 1rem; }
+.lang-toggle { display: flex; width: fit-content; border: 1.5px solid #d0dae8; border-radius: 999px; overflow: hidden; margin: 0 auto 1rem; }
 .lang-btn { padding: 0.3rem 1.1rem; font-size: 0.85rem; font-weight: 600; background: transparent; border: none; cursor: pointer; color: #555; transition: background 0.15s, color 0.15s; font-family: var(--font-body); }
 .lang-btn--active { background: var(--color-red); color: #fff; }
 .lang-btn:not(.lang-btn--active):hover { background: #f0f4ff; color: var(--color-red); }
 
-/* Training brand logos */
-.training-brand { display: flex; align-items: center; justify-content: center; gap: 2rem; margin-top: 1.25rem; flex-wrap: wrap; }
-.training-brand-logo { height: 36px; width: auto; object-fit: contain; opacity: 0.8; }
+/* Training intro */
+.training-intro { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.5rem; margin-top: 1.25rem; }
 
 /* Resource list container */
 .resource-list { list-style: none; }

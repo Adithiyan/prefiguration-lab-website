@@ -301,9 +301,17 @@
     "fr": "Série de formation en six modules sur le démarrage d'une communauté de pratique — coproduite par le Laboratoire sur la Préfiguration et l'École de management Telfer, Université d'Ottawa."
   },
   "training": {
-    "brand": {
-      "plab": "images/PLab logo - transparent.png",
-      "telfer": "https://telfer.uottawa.ca/assets/images/brand/Tertiary_Black3.png"
+    "intro": {
+      "copy": {
+        "en": "This training is made up of six video modules, available in English and French, that guide you through launching a community of practice, from its identity to its impact. Start by browsing the introduction document, then watch the modules at your own pace.",
+        "fr": "Cette formation se compose de six modules vidéo, offerts en français et en anglais, qui accompagnent le démarrage d'une communauté de pratique, de son identité jusqu'à son impact. Parcourez d'abord le document d'introduction, puis visionnez les modules à votre rythme."
+      },
+      "pdfEn": "data-files/Prefiguration%20Lab%202026%20-%20Succeding%20with%20a%20community%20of%20practice.pdf",
+      "pdfFr": "data-files/Lab%20prefiguration%202026%20-%20Reussir%20une%20communaute%20de%20pratique.pdf",
+      "pdfLabel": {
+        "en": "Browse the introduction document",
+        "fr": "Parcourir le document d'introduction"
+      }
     },
     "modules": [
       {
@@ -313,8 +321,8 @@
           "en": "We explore what the community stands for: its shared practice, who belongs, and where its boundaries lie.",
           "fr": "Nous explorons ce que la communauté représente : sa pratique partagée, ses membres et ses frontières."
         },
-        "videoEn": "https://www.youtube.com/embed/AIBB0vziLBc?cc_load_policy=0",
-        "videoFr": "https://www.youtube.com/embed/IZOk6L9zCY4?cc_load_policy=0",
+        "videoEn": "https://www.youtube.com/embed/6BGMMTT0o9U?cc_load_policy=0",
+        "videoFr": "https://www.youtube.com/embed/6wSY-b9mV4M?cc_load_policy=0",
         "pdf": ""
       },
       {
@@ -324,8 +332,8 @@
           "en": "We define collective goals and action plans that give the community a shared direction and purpose.",
           "fr": "Nous définissons des objectifs communs et des plans d'action collectifs qui donnent une direction à la communauté."
         },
-        "videoEn": "https://www.youtube.com/embed/wQhq294iOV8?cc_load_policy=0",
-        "videoFr": "https://www.youtube.com/embed/yZP-_qPMQMg?cc_load_policy=0",
+        "videoEn": "https://www.youtube.com/embed/wSQC5JNxIgo?cc_load_policy=0",
+        "videoFr": "https://www.youtube.com/embed/jROcNVO8X9A?cc_load_policy=0",
         "pdf": ""
       },
       {
@@ -335,8 +343,8 @@
           "en": "We establish meeting rhythms and session formats that sustain participation and build community over time.",
           "fr": "Nous établissons des rythmes de rencontre et des formats de séance qui maintiennent l'engagement des membres dans le temps."
         },
-        "videoEn": "https://www.youtube.com/embed/88Rd4j7BXj4?cc_load_policy=0",
-        "videoFr": "https://www.youtube.com/embed/2URtubJj8ME?cc_load_policy=0",
+        "videoEn": "https://www.youtube.com/embed/a3jE4M3vCBU?cc_load_policy=0",
+        "videoFr": "https://www.youtube.com/embed/q7OFQ9qLDFI?cc_load_policy=0",
         "pdf": ""
       },
       {
@@ -346,8 +354,8 @@
           "en": "We structure how decisions get made so the community can self-organize while staying coordinated.",
           "fr": "Nous structurons les prises de décision pour que la communauté puisse s'autoorganiser tout en restant coordonnée."
         },
-        "videoEn": "https://www.youtube.com/embed/--i63-nNf6g?cc_load_policy=0",
-        "videoFr": "https://www.youtube.com/embed/zXxYSYsZLoc?cc_load_policy=0",
+        "videoEn": "https://www.youtube.com/embed/d6J4Hz9iYlA?cc_load_policy=0",
+        "videoFr": "https://www.youtube.com/embed/ejMRzdYLtvI?cc_load_policy=0",
         "pdf": ""
       },
       {
@@ -357,8 +365,8 @@
           "en": "We map the organizational landscape around the community, including its affiliations, resources, and key partnerships.",
           "fr": "Nous cartographions le paysage organisationnel de la communauté, notamment ses affiliations, ressources et partenariats clés."
         },
-        "videoEn": "https://www.youtube.com/embed/margn54qXkE?cc_load_policy=0",
-        "videoFr": "https://www.youtube.com/embed/aeKyB-67Kqg?cc_load_policy=0",
+        "videoEn": "https://www.youtube.com/embed/lMBHs5vNAvE?cc_load_policy=0",
+        "videoFr": "https://www.youtube.com/embed/0QxGwuGMeHg?cc_load_policy=0",
         "pdf": ""
       },
       {
@@ -368,8 +376,8 @@
           "en": "We assess outcomes for members and their organizations, setting clear metrics and timelines to track progress.",
           "fr": "Nous évaluons les retombées pour les membres et leurs organisations en fixant des indicateurs et des échéanciers pour mesurer l'impact."
         },
-        "videoEn": "https://www.youtube.com/embed/ncjCWnWKMqk?cc_load_policy=0",
-        "videoFr": "https://www.youtube.com/embed/FlzrjVs_YHI?cc_load_policy=0",
+        "videoEn": "https://www.youtube.com/embed/rBb0vQR6QK0?cc_load_policy=0",
+        "videoFr": "https://www.youtube.com/embed/yBrQIa7BLX0?cc_load_policy=0",
         "pdf": ""
       }
     ]
