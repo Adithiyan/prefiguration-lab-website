@@ -37,7 +37,8 @@
       "category": "education",
       "organizations": [
         "Telfer",
-        "Green Academy"
+        "Green Academy",
+        "CSIID"
       ],
       "authors": [
         "Mathieu Bouchard",
@@ -88,7 +89,8 @@
       "pdfLabel": "AOM 2025 slides",
       "category": "health",
       "organizations": [
-        "FRQSC"
+        "FRQSC",
+        "SSHRC"
       ],
       "authors": [
         "Mathieu Bouchard",
