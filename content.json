@@ -113,23 +113,6 @@
       ]
     },
     {
-      "title": "Negotiating (dis)order in a center for homeschoolers",
-      "blurb": "We explore how board administrators, parents, and staff educators influence an alternative pedagogal space operating outside of the formal school system.",
-      "image": "images/Homeschooling.jpg",
-      "pdf": "#",
-      "pdfLabel": "Coming soon",
-      "category": "education",
-      "organizations": [
-        "SSHRC"
-      ],
-      "authors": [
-        "Mathieu Bouchard",
-        "Samia Chreim"
-      ],
-      "studentResearchers": [
-      ]
-    },
-    {
       "title": "Human rights activism in the age of artificial intelligence",
       "blurb": "We explain how activists mobilize regulatory frameworks and public opinion to defend against the incursions of technology companies into citizens' digital rights.",
       "image": "images/Digital_rights.jpg",
@@ -146,7 +129,23 @@
         "Adithiyan Rajan"
       ],
       "studentResearchers": [
-        "Phuong Tran"
+      ]
+    },
+    {
+      "title": "Negotiating (dis)order in a center for homeschoolers",
+      "blurb": "We explore how board administrators, parents, and staff educators influence an alternative pedagogal space operating outside of the formal school system.",
+      "image": "images/Homeschooling.jpg",
+      "pdf": "#",
+      "pdfLabel": "Coming soon",
+      "category": "education",
+      "organizations": [
+        "SSHRC"
+      ],
+      "authors": [
+        "Mathieu Bouchard",
+        "Samia Chreim"
+      ],
+      "studentResearchers": [
       ]
     }
   ],
