@@ -77,7 +77,7 @@
         "Mathieu Bouchard"
       ],
       "studentResearchers": [
-        "Jacques Herve Nguetsop",
+        "Jacques Hervé Nguetsop",
         "Karina Viktor"
       ]
     },
@@ -174,10 +174,10 @@
       "email": "kvikt069@uottawa.ca"
     },
     {
-      "id": "herve",
-      "name": "Jacques Herve Nguetsop",
+      "id": "hervé",
+      "name": "Jacques Hervé Nguetsop",
       "role": "Student Researcher",
-      "bio": "Jacques Herve Nguetsop is a master’s student in Project Management at UQO. He studies how to manage complex projects, with a current focus on cycling activism to promote sustainable and equitable mobility.",
+      "bio": "Jacques Hervé Nguetsop is a master’s student in Project Management at UQO. He studies how to manage complex projects, with a current focus on cycling activism to promote sustainable and equitable mobility.",
       "photo": "images/Jacques_Herve_Nguetsop.jpg",
       "linkedin": "",
       "email": "nguetsopherve@gmail.com"
@@ -190,6 +190,15 @@
       "photo": "images/Qingyi_Zhu.jpg",
       "linkedin": "https://www.linkedin.com/in/qingyi-zhu-a46064334/",
       "email": "qzhu035@uottawa.ca"
+    },
+    {
+      "id": "ayman",
+      "name": "Ayman Ajaj",
+      "role": "Research Contributor",
+      "bio": "Ayman Ajaj is a PhD candidate in digital transformation and innovation at the University of Ottawa, focusing on the social implications of epistemic tecnology adoption.",
+      "photo": "images/Ayman_Ajaj.jpg",
+      "linkedin": "https://www.linkedin.com/in/aymanajaj/",
+      "email": "aajaj024@uottawa.ca"
     },
     {
       "id": "anthony",
@@ -375,7 +384,7 @@
   "collaborators": [
     {
       "name": "Mayur Joshi",
-      "role": "Assistant professor at the Telfer School of Management, University of Ottawa, Father Edgar Thivierge Fellowship in AI and Transformation of Work, Occupations, and Organizations",
+      "role": "Mayur Joshi is an assistant professor of information systems at the Telfer School of Management, University of Ottawa, Father Edgar Thivierge Fellowship in AI and Transformation of Work, Occupations, and Organizations",
       "id": "collab-1",
       "photo": "images/Mayur_Joshi.jpg",
       "website": "https://telfer.uottawa.ca/en/directory/mayur-joshi/",
@@ -384,7 +393,7 @@
     },
     {
       "name": "Samia Chreim",
-      "role": "Full professor at the Telfer School of Management, University of Ottawa, Ian Telfer professorship of organization studies",
+      "role": "Samia Chreim is a professor at the Telfer School of Management, University of Ottawa, and holds the Ian Telfer professorship of organization studies.",
       "id": "collab-2",
       "photo": "images/Samia_Chreim.jpg",
       "website": "https://telfer.uottawa.ca/en/directory/samia-chreim/",
@@ -393,7 +402,7 @@
     },
     {
       "name": "Ann Langley",
-      "role": "Emerita professor at HEC Montreal and Distinguished Research Environment Professor at the University of Warwick",
+      "role": "Ann Langley is an emerita professor at HEC Montreal and Distinguished Research Environment Professor at the University of Warwick.",
       "id": "collab-3",
       "photo": "images/Ann_Langley.jpg",
       "website": "https://annlangley.ca/profile/",
@@ -402,7 +411,7 @@
     },
     {
       "name": "Siddhant Ritwick",
-      "role": "Postdoctoral fellow at the University of Zurich",
+      "role": "Siddhant Ritwick is a postdoctoral fellow studying organizing and technology at the University of Zurich.",
       "id": "collab-4",
       "photo": "images/Siddhant_Ritwick.jpg",
       "website": "https://research.aalto.fi/en/persons/siddhant-ritwick/",
@@ -411,7 +420,7 @@
     },
     {
       "name": "Yao Yao",
-      "role": "Assistant professor in human resources and management at the DeGroote School of Business, McMaster University",
+      "role": "Yao Yao is an assistant professor in human resources and management at the DeGroote School of Business, McMaster University.",
       "id": "collab-5",
       "photo": "images/Yao_Yao.jpg",
       "website": "https://degroote.mcmaster.ca/profiles/yao33/",
@@ -420,7 +429,7 @@
     },
     {
       "name": "Luciano Barin Cruz",
-      "role": "Professor in the Department of Management at HEC Montreal",
+      "role": "Luciano Barin Cruz is a professor in the department of management at HEC Montreal.",
       "id": "collab-6",
       "photo": "images/Luciano_Barin_Cruz.jpg",
       "website": "https://www.hec.ca/en/profs/luciano.barin-cruz.html",
@@ -429,7 +438,7 @@
     },
     {
       "name": "Steve Maguire",
-      "role": "Professor and Deputy Dean for Research at the University of Sydney Business School",
+      "role": "Steve Maguire is a professor and the deputy dean for research at the University of Sydney Business School.",
       "id": "collab-7",
       "photo": "images/Steve_Maguire.jpg",
       "website": "https://www.sydney.edu.au/business/about/our-people/academic-staff/steven-maguire.html",
@@ -438,7 +447,7 @@
     },
     {
       "name": "Madeline Toubiana",
-      "role": "Professor of Strategy and Organization and Desmarais Chair in Entrepreneurship at the Telfer School of Management, University of Ottawa",
+      "role": "Madeline Toubiana is a professor of strategy and organization and Desmarais chair in entrepreneurship at the Telfer School of Management, University of Ottawa.",
       "id": "collab-8",
       "photo": "images/Madeline_Toubiana.png",
       "website": "https://telfer.uottawa.ca/en/directory/madeline-toubiana/",
@@ -447,7 +456,7 @@
     },
     {
       "name": "Saouré Kouamé",
-      "role": "Associate Professor of Strategy at the Telfer School of Management, University of Ottawa",
+      "role": "Saouré Kouamé is an associate professor of strategy at the Telfer School of Management, University of Ottawa.",
       "id": "collab-9",
       "photo": "images/Saouré_Kouamé.jpg",
       "website": "https://telfer.uottawa.ca/fr/repertoire/saoure-kouame/",
@@ -456,24 +465,16 @@
     },
     {
       "name": "Timothy Hannigan",
-      "role": "Associate Professor of Strategy and Organization and the Father Edgar Thivierge Chair in Canadian Business at the Telfer School of Management, University of Ottawa",
+      "role": "Timothy Hannigan is an associate professor of strategy and organization and the Father Edgar Thivierge chair in Canadian business at the Telfer School of Management, University of Ottawa.",
       "id": "collab-10",
       "photo": "images/Tim_Hannigan.jpg",
       "website": "https://telfer.uottawa.ca/en/directory/tim-hannigan/",
       "linkedin": "https://www.linkedin.com/in/timhannigan/",
       "scholar": "https://scholar.google.com/citations?user=0-tyIUkAAAAJ&hl=en"
     },
-        {
-      "name": "Ayman Ajaj",
-      "role": "PhD candidate in Digital Transformation and Innovation at uOttawa, focusing on the social implications of epistemic tecnology adoption.",
-      "id": "collab-11",
-      "photo": "images/Ayman_Ajaj.jpg",
-      "linkedin": "https://www.linkedin.com/in/aymanajaj/",
-      "scholar": ""
-    },
     {
-      "name": "Anaîs Del Bono",
-      "role": "PhD candidate in Management and Strategy at HEC Montréal",
+      "name": "Anaïs Del Bono",
+      "role": "Anaïs Del Bono is a PhD candidate in management and strategy at HEC Montréal, interested in emotion and pedagogical innovation.",
       "id": "collab-13",
       "photo": "images/Anais_del_Bono.jpg",
       "website": "https://theconversation.com/profiles/ana-s-del-bono-1482447",
