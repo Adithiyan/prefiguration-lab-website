@@ -133,15 +133,8 @@
       "title": "Human rights activism in the age of artificial intelligence",
       "blurb": "We explain how activists mobilize regulatory frameworks and public opinion to defend against the incursions of technology companies into citizens' digital rights.",
       "image": "images/Digital_rights.jpg",
-      "pdf": "#",
-      "pdfLabel": "Coming soon",
-      "resources": [
-       {
-          "title": "IDeaS 2026 Slides",
-          "pdf": "data-files/2026-04-21 IDeaS - Digital rights activism.pdf",
-          "label": "IDeaS 2026 Slides"
-        }
-      ],
+      "pdf": "data-files/2026-04-21 IDeaS - Digital rights activism.pdf",
+      "pdfLabel": "IDeaS 2026 slides",
       "category": "technology",
       "organizations": [
         "SSHRC"
