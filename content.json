@@ -15,22 +15,6 @@
   "projectsCopy": "Take a look at what keeps us busy right now.",
   "projects": [
     {
-      "title": "The professionalization project of peer support workers",
-      "blurb": "We examine how peer support workers have sought over the last two decades to carve out a space for their practice within the professional sector of mental health care.",
-      "image": "images/Peer_support.jpg",
-      "pdf": "data-files/Bouchard et al. - Liminal becomings - AOM 2025.pdf",
-      "pdfLabel": "AOM 2025 slides",
-      "category": "health",
-      "organizations": [
-        "FRQSC"
-      ],
-      "authors": [
-        "Mathieu Bouchard",
-        "Steve Maguire",
-        "Ann Langley",
-        "Luciano Barin Cruz"]
-    },
-    {
       "title": "Prefigurative pedagogies in business schools",
       "blurb": "We experiment with new ways of learning together that harness utopian imagination to guide action here and now toward desirable futures.",
       "image": "images/Prefigurative pedagogy.jpg",
@@ -95,6 +79,22 @@
         "Jacques Herve Nguetsop",
         "Karina Viktor"
       ]
+    },
+    {
+      "title": "The professionalization project of peer support workers",
+      "blurb": "We examine how peer support workers have sought over the last two decades to carve out a space for their practice within the professional sector of mental health care.",
+      "image": "images/Peer_support.jpg",
+      "pdf": "data-files/Bouchard et al. - Liminal becomings - AOM 2025.pdf",
+      "pdfLabel": "AOM 2025 slides",
+      "category": "health",
+      "organizations": [
+        "FRQSC"
+      ],
+      "authors": [
+        "Mathieu Bouchard",
+        "Steve Maguire",
+        "Ann Langley",
+        "Luciano Barin Cruz"]
     },
     {
       "title": "Bonding rituals in the workplace",
