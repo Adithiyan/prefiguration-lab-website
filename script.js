@@ -1181,27 +1181,47 @@ function slugify(value) {
 
 function initAnimations() {
   // --- Nav active link tracking ---
-  const sections = document.querySelectorAll("section[id]");
-  const navLinks = document.querySelectorAll(".main-nav a");
+  const sections = Array.from(document.querySelectorAll("section[id]"));
+  const navLinks = Array.from(document.querySelectorAll(".main-nav a"));
+  const header = document.querySelector(".site-header");
+  let navFrame = 0;
 
-  const navObserver = new IntersectionObserver(
-    (entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          const id = entry.target.id;
-          navLinks.forEach((link) => {
-            link.classList.toggle(
-              "nav-active",
-              link.getAttribute("href") === `#${id}`
-            );
-          });
+  const linkFor = (section) =>
+    navLinks.find((link) => link.getAttribute("href") === `#${section.id}`);
+
+  const updateActiveLink = () => {
+    navFrame = 0;
+    const line = (header ? header.offsetHeight : 0) + window.innerHeight * 0.35;
+    const scrollBottom = window.scrollY + window.innerHeight;
+    const atBottom = scrollBottom >= document.documentElement.scrollHeight - 2;
+    let active = navLinks[0];
+
+    if (atBottom) {
+      active = navLinks[navLinks.length - 1];
+    } else if (window.scrollY > 0) {
+      // On tall screens a later section can already sit above the line at the
+      // very top, so the first link always wins there.
+      sections.forEach((section) => {
+        if (section.getBoundingClientRect().top <= line) {
+          active = linkFor(section) || active;
         }
       });
-    },
-    { threshold: 0.25, rootMargin: "-72px 0px -55% 0px" }
-  );
+    }
 
-  sections.forEach((s) => navObserver.observe(s));
+    navLinks.forEach((link) => link.classList.toggle("nav-active", link === active));
+  };
+
+  const scheduleNavUpdate = () => {
+    if (!navFrame) navFrame = requestAnimationFrame(updateActiveLink);
+  };
+
+  window.addEventListener("scroll", scheduleNavUpdate, { passive: true });
+  window.addEventListener("resize", scheduleNavUpdate);
+  // Section positions also move when content or embeds change the page height.
+  if (window.ResizeObserver) {
+    new ResizeObserver(scheduleNavUpdate).observe(document.body);
+  }
+  scheduleNavUpdate();
 
   // --- Scroll entrance animations ---
   const animTargets = document.querySelectorAll(
